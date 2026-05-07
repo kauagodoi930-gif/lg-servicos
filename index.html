@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LG Serviços</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f0f0f;
+      color: white;
+    }
+
+    header {
+      background: #111;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #222;
+    }
+
+    header h1 {
+      color: #22c55e;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    .hero {
+      padding: 100px 20px;
+      text-align: center;
+      background: linear-gradient(to right, #111, #1f1f1f);
+    }
+
+    .hero h2 {
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: #ccc;
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background: #22c55e;
+      color: black;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    .banner {
+      height: 350px;
+      background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1600&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .banner h2 {
+      font-size: 45px;
+      background: rgba(0,0,0,0.7);
+      padding: 20px;
+      border-radius: 15px;
+    }
+
+    .services {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .services h2 {
+      margin-bottom: 40px;
+      font-size: 40px;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #181818;
+      padding: 30px;
+      border-radius: 15px;
+      width: 300px;
+      border: 1px solid #2a2a2a;
+    }
+
+    .card h3 {
+      color: #22c55e;
+      margin-bottom: 15px;
+    }
+
+    .contact {
+      padding: 80px 20px;
+      text-align: center;
+      background: #181818;
+    }
+
+    .contact p {
+      margin-top: 15px;
+      color: #ccc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #222;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>LG Serviços</h1>
+
+    <nav>
+      <a href="#">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Serviços Profissionais Para Empresas e Residências</h2>
+
+    <p>
+      A LG Serviços oferece soluções modernas com qualidade,
+      compromisso e atendimento profissional.
+    </p>
+
+    <a class="btn" href="https://wa.me/5531987726558" target="_blank">
+      Solicitar Orçamento
+    </a>
+  </section>
+
+  <section class="banner">
+    <h2>Qualidade • Compromisso • Excelência</h2>
+  </section>
+
+  <section class="services" id="servicos">
+    <h2>Nossos Serviços</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Pintura</h3>
+        <p>Serviços de pintura residencial e comercial com acabamento profissional.</p>
+      </div>
+
+      <div class="card">
+        <h3>Hidráulica</h3>
+        <p>Manutenção e instalações hidráulicas com qualidade e segurança.</p>
+      </div>
+
+      <div class="card">
+        <h3>Jardinagem</h3>
+        <p>Cuidados completos para jardins e áreas verdes.</p>
+      </div>
+
+      <div class="card">
+        <h3>Elétrica</h3>
+        <p>Serviços elétricos residenciais e comerciais com eficiência.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contato">
+    <h2>Entre em Contato</h2>
+
+    <p>📞 WhatsApp: (31) 98772-6558</p>
+    <p>✉️ izacmachadogodoi@gmail.com</p>
+
+    <br />
+
+    <a class="btn" href="https://wa.me/5531987726558" target="_blank">
+      Chamar no WhatsApp
+    </a>
+  </section>
+
+  <footer>
+    © 2026 LG Serviços — Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
